@@ -1,0 +1,28 @@
+[
+  {
+    "schemaVersion": "1.0",
+    "recordType": "JOB",
+    "content": {
+      "company": "Zvoove",
+      "title": "Senior AI-Native Fullstack Engineer (m/w/d)",
+      "date": "2026-08-09T11:09:06Z",
+      "is_remote": false,
+      "role_family": "AI/ML",
+      "url": "https://www.arbeitnow.com/jobs/companies/zvoove/senior-ai-native-fullstack-engineer-de-munchen-385334",
+      "source": "Arbeitnow"
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "JOB",
+    "content": {
+      "company": "A.Team",
+      "title": "Senior Independent AI Engineer / Architect",
+      "date": "2026-07-16T10:10:45Z",
+      "is_remote": false,
+      "role_family": "AI/ML",
+      "url": "https://remotive.com/remote-jobs/software-development/senior-independent-ai-engineer-architect-1919266",
+      "source": "Remotive"
+    }
+  }
+]

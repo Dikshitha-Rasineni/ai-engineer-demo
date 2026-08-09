@@ -1,0 +1,962 @@
+[
+  {
+    "chunkIndex": 0,
+    "text": "Learning When to Trust via Selective Context Preference Optimization\nXian Sun, Wei Chow, Yingshuo Wang, Junhao Liu, Wei Gao, Qing Wu, Lingdong Kong\nhttps://arxiv.org/abs/2608.06377v1\nhttps://github.com/worldbench/SCOPE\n3\n2026-08-06T17:59:58Z",
+    "response": "The research paper titled \"Learning When to Trust via Selective Context Preference Optimization\" explores a method for determining when to trust certain contexts or information sources. This approach involves optimizing preferences selectively based on context, aiming to enhance decision-making processes by better understanding and utilizing available data. The authors are Xian Sun, Wei Chow, Yingshuo Wang, Junhao Liu, Wei Gao, Qing Wu, and Lingdong Kong, and the paper was published on 2026-08-06.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "RESEARCH_PAPER",
+      "content": {
+        "title": "Learning When to Trust via Selective Context Preference Optimization",
+        "authors": [
+          "Xian Sun",
+          "Wei Chow",
+          "Yingshuo Wang",
+          "Junhao Liu",
+          "Wei Gao",
+          "Qing Wu",
+          "Lingdong Kong"
+        ],
+        "paper_url": "https://arxiv.org/abs/2608.06377v1",
+        "github_url": "https://github.com/worldbench/SCOPE",
+        "github_stars": 3,
+        "published_date": "2026-08-06T17:59:58Z"
+      },
+      "entityType": "RESEARCH_PAPER",
+      "entityName": "Learning When to Trust via Selective Context Preference Optimization",
+      "entityKey": "research_paper:learning when to trust via selective context preference optimization"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "Tracing the Heart: An Evidence-Linked Pipeline for Heart-Failure Feature Engineering\nSoorya Ram Shimgekar, Michelle Hu, Dorisa Shehi, Daniel Kang, Roy Ka-Wei Lee, Koustuv Saha, Christian Poellabauer, Christopher Lee, Sajeev Singh, Piyum Zonooz, Navin Kumar, Zeeshan Ahmed, Priyadarshini Kachroo\nhttps://arxiv.org/abs/2608.06366v1\n2026-08-06T17:57:37Z",
+    "response": "The research paper titled \"Tracing the Heart: An Evidence-Linked Pipeline for Heart-Failure Feature Engineering\" presents an evidence-linked pipeline for feature engineering in heart failure analysis. The summary is based on the title and does not include additional methods, results, datasets, or findings beyond what is provided.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "RESEARCH_PAPER",
+      "content": {
+        "title": "Tracing the Heart: An Evidence-Linked Pipeline for Heart-Failure Feature Engineering",
+        "authors": [
+          "Soorya Ram Shimgekar",
+          "Michelle Hu",
+          "Dorisa Shehi",
+          "Daniel Kang",
+          "Roy Ka-Wei Lee",
+          "Koustuv Saha",
+          "Christian Poellabauer",
+          "Christopher Lee",
+          "Sajeev Singh",
+          "Piyum Zonooz",
+          "Navin Kumar",
+          "Zeeshan Ahmed",
+          "Priyadarshini Kachroo"
+        ],
+        "paper_url": "https://arxiv.org/abs/2608.06366v1",
+        "github_url": null,
+        "github_stars": null,
+        "published_date": "2026-08-06T17:57:37Z"
+      },
+      "entityType": "RESEARCH_PAPER",
+      "entityName": "Tracing the Heart: An Evidence-Linked Pipeline for Heart-Failure Feature Engineering",
+      "entityKey": "research_paper:tracing the heart an evidence linked pipeline for heart failure feature engineering"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "Investigating Artificial Intelligence Digital Sovereignty in Mobile Shopping Apps: A Case Study of Nigeria\nGeorge Grispos, Sajda Qureshi\nhttps://arxiv.org/abs/2608.06364v1\n2026-08-06T17:57:28Z",
+    "response": "The research paper titled \"Investigating Artificial Intelligence Digital Sovereignty in Mobile Shopping Apps: A Case Study of Nigeria\" focuses on examining AI digital sovereignty within mobile shopping applications, specifically through a case study of Nigeria. The authors are George Grispos and Sajda Qureshi.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "RESEARCH_PAPER",
+      "content": {
+        "title": "Investigating Artificial Intelligence Digital Sovereignty in Mobile Shopping Apps: A Case Study of Nigeria",
+        "authors": [
+          "George Grispos",
+          "Sajda Qureshi"
+        ],
+        "paper_url": "https://arxiv.org/abs/2608.06364v1",
+        "github_url": null,
+        "github_stars": null,
+        "published_date": "2026-08-06T17:57:28Z"
+      },
+      "entityType": "RESEARCH_PAPER",
+      "entityName": "Investigating Artificial Intelligence Digital Sovereignty in Mobile Shopping Apps: A Case Study of Nigeria",
+      "entityKey": "research_paper:investigating artificial intelligence digital sovereignty in mobile shopping apps a case study of nigeria"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "An Optimal Agnostic PAC Algorithm\nMarkus Engelund Mathiasen, Jian Qian, Nikita Zhivotovskiy\nhttps://arxiv.org/abs/2608.06363v1\n2026-08-06T17:57:25Z",
+    "response": "The research paper titled \"An Optimal Agnostic PAC Algorithm\" explores an optimal algorithm in the context of the Probably Approximately Correct (PAC) learning framework, focusing on agnostic settings where the data may not be consistent with any hypothesis in the hypothesis class. The authors are Markus Engelund Mathiasen, Jian Qian, and Nikita Zhivotovskiy, and the paper was published on 2026-08-06.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "RESEARCH_PAPER",
+      "content": {
+        "title": "An Optimal Agnostic PAC Algorithm",
+        "authors": [
+          "Markus Engelund Mathiasen",
+          "Jian Qian",
+          "Nikita Zhivotovskiy"
+        ],
+        "paper_url": "https://arxiv.org/abs/2608.06363v1",
+        "github_url": null,
+        "github_stars": null,
+        "published_date": "2026-08-06T17:57:25Z"
+      },
+      "entityType": "RESEARCH_PAPER",
+      "entityName": "An Optimal Agnostic PAC Algorithm",
+      "entityKey": "research_paper:an optimal agnostic pac algorithm"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "AV-AIVAT: 74x Cheaper Agent Evaluation with Certified Anytime-Valid Stopping in Imperfect-Information Games\nBoning Li, Yu Chen, Longbo Huang\nhttps://arxiv.org/abs/2608.06362v1\n2026-08-06T17:57:11Z",
+    "response": "The research paper titled \"AV-AIVAT: 74x Cheaper Agent Evaluation with Certified Anytime-Valid Stopping in Imperfect-Information Games\" focuses on developing a method for evaluating agents in games where information is incomplete, achieving a significant reduction in cost (74 times cheaper) while ensuring the evaluations remain valid at any point in time.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "RESEARCH_PAPER",
+      "content": {
+        "title": "AV-AIVAT: 74x Cheaper Agent Evaluation with Certified Anytime-Valid Stopping in Imperfect-Information Games",
+        "authors": [
+          "Boning Li",
+          "Yu Chen",
+          "Longbo Huang"
+        ],
+        "paper_url": "https://arxiv.org/abs/2608.06362v1",
+        "github_url": null,
+        "github_stars": null,
+        "published_date": "2026-08-06T17:57:11Z"
+      },
+      "entityType": "RESEARCH_PAPER",
+      "entityName": "AV-AIVAT: 74x Cheaper Agent Evaluation with Certified Anytime-Valid Stopping in Imperfect-Information Games",
+      "entityKey": "research_paper:av aivat 74x cheaper agent evaluation with certified anytime valid stopping in imperfect information games"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "Anthropic is turning Claude Code’s auto mode on by default\nTechCrunch\nhttps://techcrunch.com/2026/08/09/anthropic-is-turning-claude-codes-auto-mode-on-by-default/\n2026-08-09T19:20:32Z",
+    "response": "The article from TechCrunch reports that Anthropic is defaulting to auto mode for Claude's code generation feature. The main takeaway is that users will now have Claude Code in auto mode by default when using the tool.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "NEWS",
+      "content": {
+        "title": "Anthropic is turning Claude Code’s auto mode on by default",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/08/09/anthropic-is-turning-claude-codes-auto-mode-on-by-default/",
+        "published_at": "2026-08-09T19:20:32Z"
+      },
+      "entityType": "NEWS",
+      "entityName": "TechCrunch",
+      "entityKey": "news:techcrunch"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "The AI safety test is becoming a safety risk\nTechCrunch\nhttps://techcrunch.com/2026/08/09/the-ai-safety-test-is-becoming-a-safety-risk/\n2026-08-09T14:30:00Z",
+    "response": "The article from TechCrunch discusses how an AI safety test designed to ensure the security and reliability of artificial intelligence systems might itself pose new risks, highlighting concerns about the potential unintended consequences of such tests. The main takeaway is that while safety measures are crucial, they must be carefully implemented to avoid creating new vulnerabilities or hazards.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "NEWS",
+      "content": {
+        "title": "The AI safety test is becoming a safety risk",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/08/09/the-ai-safety-test-is-becoming-a-safety-risk/",
+        "published_at": "2026-08-09T14:30:00Z"
+      },
+      "entityType": "NEWS",
+      "entityName": "TechCrunch",
+      "entityKey": "news:techcrunch"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "Scammers are enrolling fake students at US community colleges and using AI to collect financial aid\nThe Decoder\nhttps://the-decoder.com/scammers-are-enrolling-fake-students-at-us-community-colleges-and-using-ai-to-collect-financial-aid/\n2026-08-09T13:00:59Z",
+    "response": "The article discusses a scam where fake students are enrolling in US community colleges and using AI to fraudulently collect financial aid. The main takeaway is the growing threat of technological-enabled fraud in educational institutions.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "NEWS",
+      "content": {
+        "title": "Scammers are enrolling fake students at US community colleges and using AI to collect financial aid",
+        "source": "The Decoder",
+        "url": "https://the-decoder.com/scammers-are-enrolling-fake-students-at-us-community-colleges-and-using-ai-to-collect-financial-aid/",
+        "published_at": "2026-08-09T13:00:59Z"
+      },
+      "entityType": "NEWS",
+      "entityName": "The Decoder",
+      "entityKey": "news:the decoder"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "Google Deepmind's WeatherNext predicts cyclone tracks and intensity at the same time\nThe Decoder\nhttps://the-decoder.com/google-deepminds-weathernext-predicts-cyclone-tracks-and-intensity-at-the-same-time/\n2026-08-09T12:29:06Z",
+    "response": "Google DeepMind's WeatherNext predicts both cyclone tracks and intensity simultaneously, according to an article in The Decoder published on August 9, 2026. The main takeaway is that this technology aims to improve weather forecasting accuracy for cyclones.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "NEWS",
+      "content": {
+        "title": "Google Deepmind's WeatherNext predicts cyclone tracks and intensity at the same time",
+        "source": "The Decoder",
+        "url": "https://the-decoder.com/google-deepminds-weathernext-predicts-cyclone-tracks-and-intensity-at-the-same-time/",
+        "published_at": "2026-08-09T12:29:06Z"
+      },
+      "entityType": "NEWS",
+      "entityName": "The Decoder",
+      "entityKey": "news:the decoder"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "AI is flooding Britain's employment courts with lawsuits\nThe Decoder\nhttps://the-decoder.com/ai-is-flooding-britains-employment-courts-with-lawsuits/\n2026-08-09T10:26:43Z",
+    "response": "The article discusses how artificial intelligence is leading to an increase in employment court lawsuits in Britain. The main takeaway is that AI-related issues are becoming a significant concern in labor disputes.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "NEWS",
+      "content": {
+        "title": "AI is flooding Britain's employment courts with lawsuits",
+        "source": "The Decoder",
+        "url": "https://the-decoder.com/ai-is-flooding-britains-employment-courts-with-lawsuits/",
+        "published_at": "2026-08-09T10:26:43Z"
+      },
+      "entityType": "NEWS",
+      "entityName": "The Decoder",
+      "entityKey": "news:the decoder"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "Senior AI-Native Fullstack Engineer (m/w/d)\nZvoove\n2026-08-09T11:09:06Z\nFalse\nAI/ML\nArbeitnow\nhttps://www.arbeitnow.com/jobs/companies/zvoove/senior-ai-native-fullstack-engineer-de-munchen-385334",
+    "response": "Position: Senior AI-Native Fullstack Engineer\nCompany: Zvoove\nRemote Status: On-site\nRole Family: AI/ML\nThe role involves working as a full-stack engineer with a focus on AI-native technologies, based in Munich.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "JOB",
+      "content": {
+        "company": "Zvoove",
+        "title": "Senior AI-Native Fullstack Engineer (m/w/d)",
+        "date": "2026-08-09T11:09:06Z",
+        "is_remote": false,
+        "role_family": "AI/ML",
+        "url": "https://www.arbeitnow.com/jobs/companies/zvoove/senior-ai-native-fullstack-engineer-de-munchen-385334",
+        "source": "Arbeitnow"
+      },
+      "entityType": "JOB",
+      "entityName": "Zvoove",
+      "entityKey": "job:zvoove"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "Senior Independent AI Engineer / Architect\nA.Team\n2026-07-16T10:10:45Z\nFalse\nAI/ML\nRemotive\nhttps://remotive.com/remote-jobs/software-development/senior-independent-ai-engineer-architect-1919266",
+    "response": "A-team is seeking a Senior Independent AI Engineer / Architect who will not work remotely. The role falls under the AI/ML family and was posted on 2026-07-16T10:10:45Z via Remotive.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "JOB",
+      "content": {
+        "company": "A.Team",
+        "title": "Senior Independent AI Engineer / Architect",
+        "date": "2026-07-16T10:10:45Z",
+        "is_remote": false,
+        "role_family": "AI/ML",
+        "url": "https://remotive.com/remote-jobs/software-development/senior-independent-ai-engineer-architect-1919266",
+        "source": "Remotive"
+      },
+      "entityType": "JOB",
+      "entityName": "A.Team",
+      "entityKey": "job:a team"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "CircuitHub\n58",
+    "response": "CircuitHub is a startup with 58 employees.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "STARTUP",
+      "source": {
+        "name": "Y Combinator",
+        "url": "https://www.ycombinator.com/companies/circuithub"
+      },
+      "content": {
+        "entityName": "CircuitHub",
+        "employeeCount": 58
+      },
+      "collectedAt": "2026-08-09T21:11:02.436232+00:00",
+      "entityType": "STARTUP",
+      "entityName": "CircuitHub",
+      "entityKey": "startup:circuithub"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "iCracked\n51",
+    "response": "Startup Name: iCracked\nEmployee Count: 51",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "STARTUP",
+      "source": {
+        "name": "Y Combinator",
+        "url": "https://www.ycombinator.com/companies/icracked"
+      },
+      "content": {
+        "entityName": "iCracked",
+        "employeeCount": 51
+      },
+      "collectedAt": "2026-08-09T21:11:02.436246+00:00",
+      "entityType": "STARTUP",
+      "entityName": "iCracked",
+      "entityKey": "startup:icracked"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "42Floors\n60",
+    "response": "Startup Name: 42Floors\nEmployee Count: 60",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "STARTUP",
+      "source": {
+        "name": "Y Combinator",
+        "url": "https://www.ycombinator.com/companies/42floors"
+      },
+      "content": {
+        "entityName": "42Floors",
+        "employeeCount": 60
+      },
+      "collectedAt": "2026-08-09T21:11:02.436250+00:00",
+      "entityType": "STARTUP",
+      "entityName": "42Floors",
+      "entityKey": "startup:42floors"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "PlanGrid\n355",
+    "response": "PlanGrid is a startup with 355 employees.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "STARTUP",
+      "source": {
+        "name": "Y Combinator",
+        "url": "https://www.ycombinator.com/companies/plangrid"
+      },
+      "content": {
+        "entityName": "PlanGrid",
+        "employeeCount": 355
+      },
+      "collectedAt": "2026-08-09T21:11:02.436253+00:00",
+      "entityType": "STARTUP",
+      "entityName": "PlanGrid",
+      "entityKey": "startup:plangrid"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "WireOver\n2",
+    "response": "WireOver is a startup with 2 employees.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "STARTUP",
+      "source": {
+        "name": "Y Combinator",
+        "url": "https://www.ycombinator.com/companies/wireover"
+      },
+      "content": {
+        "entityName": "WireOver",
+        "employeeCount": 2
+      },
+      "collectedAt": "2026-08-09T21:11:02.436256+00:00",
+      "entityType": "STARTUP",
+      "entityName": "WireOver",
+      "entityKey": "startup:wireover"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "ChatGPT\nChatGPT\nFREEMIUM",
+    "response": "Product Name: ChatGPT\nStartup/Company: ChatGPT\nPricing Model: Freemium",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "PRODUCT",
+      "source": {
+        "name": "AIFOXX",
+        "url": "https://chat.openai.com"
+      },
+      "content": {
+        "startupName": "ChatGPT",
+        "productName": "ChatGPT",
+        "pricingModel": "FREEMIUM"
+      },
+      "collectedAt": "2026-08-09T21:14:18.751996+00:00",
+      "entityType": "PRODUCT",
+      "entityName": "ChatGPT",
+      "entityKey": "product:chatgpt"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "Google Gemini\nGoogle Gemini\nFREEMIUM",
+    "response": "Product: Google Gemini\nPricing Model: Freemium\nCompany: Google",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "PRODUCT",
+      "source": {
+        "name": "AIFOXX",
+        "url": "https://gemini.google.com"
+      },
+      "content": {
+        "startupName": "Google Gemini",
+        "productName": "Google Gemini",
+        "pricingModel": "FREEMIUM"
+      },
+      "collectedAt": "2026-08-09T21:14:18.752022+00:00",
+      "entityType": "PRODUCT",
+      "entityName": "Google Gemini",
+      "entityKey": "product:google gemini"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "Claude\nClaude\nFREEMIUM",
+    "response": "Product Name: Claude\nStartup/Company: Claude\nPricing Model: Freemium\nEntity Type: Product",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "PRODUCT",
+      "source": {
+        "name": "AIFOXX",
+        "url": "https://claude.ai"
+      },
+      "content": {
+        "startupName": "Claude",
+        "productName": "Claude",
+        "pricingModel": "FREEMIUM"
+      },
+      "collectedAt": "2026-08-09T21:14:18.752028+00:00",
+      "entityType": "PRODUCT",
+      "entityName": "Claude",
+      "entityKey": "product:claude"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "Perplexity\nPerplexity\nFREEMIUM",
+    "response": "Product Name: Perplexity  \nStartup/Company: Perplexity  \nPricing Model: Freemium",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "PRODUCT",
+      "source": {
+        "name": "AIFOXX",
+        "url": "https://perplexity.ai"
+      },
+      "content": {
+        "startupName": "Perplexity",
+        "productName": "Perplexity",
+        "pricingModel": "FREEMIUM"
+      },
+      "collectedAt": "2026-08-09T21:14:18.752034+00:00",
+      "entityType": "PRODUCT",
+      "entityName": "Perplexity",
+      "entityKey": "product:perplexity"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "Microsoft Copilot\nMicrosoft Copilot\nFREEMIUM",
+    "response": "Microsoft Copilot is a product with a freemium pricing model.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "PRODUCT",
+      "source": {
+        "name": "AIFOXX",
+        "url": "https://copilot.microsoft.com"
+      },
+      "content": {
+        "startupName": "Microsoft Copilot",
+        "productName": "Microsoft Copilot",
+        "pricingModel": "FREEMIUM"
+      },
+      "collectedAt": "2026-08-09T21:14:18.752039+00:00",
+      "entityType": "PRODUCT",
+      "entityName": "Microsoft Copilot",
+      "entityKey": "product:microsoft copilot"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "Learning When to Trust via Selective Context Preference Optimization\nXian Sun, Wei Chow, Yingshuo Wang, Junhao Liu, Wei Gao, Qing Wu, Lingdong Kong\nhttps://arxiv.org/abs/2608.06377v1\nhttps://github.com/worldbench/SCOPE\n3\n2026-08-06T17:59:58Z",
+    "response": "The research paper titled \"Learning When to Trust via Selective Context Preference Optimization\" explores a method for determining when to trust certain contexts or information sources based on selective context preference optimization. The authors are Xian Sun, Wei Chow, Yingshuo Wang, Junhao Liu, Wei Gao, Qing Wu, and Lingdong Kong. The paper was published on 2026-08-06.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "RESEARCH_PAPER",
+      "content": {
+        "title": "Learning When to Trust via Selective Context Preference Optimization",
+        "authors": [
+          "Xian Sun",
+          "Wei Chow",
+          "Yingshuo Wang",
+          "Junhao Liu",
+          "Wei Gao",
+          "Qing Wu",
+          "Lingdong Kong"
+        ],
+        "paper_url": "https://arxiv.org/abs/2608.06377v1",
+        "github_url": "https://github.com/worldbench/SCOPE",
+        "github_stars": 3,
+        "published_date": "2026-08-06T17:59:58Z"
+      },
+      "entityType": "RESEARCH_PAPER",
+      "entityName": "Learning When to Trust via Selective Context Preference Optimization",
+      "entityKey": "research_paper:learning when to trust via selective context preference optimization"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "Tracing the Heart: An Evidence-Linked Pipeline for Heart-Failure Feature Engineering\nSoorya Ram Shimgekar, Michelle Hu, Dorisa Shehi, Daniel Kang, Roy Ka-Wei Lee, Koustuv Saha, Christian Poellabauer, Christopher Lee, Sajeev Singh, Piyum Zonooz, Navin Kumar, Zeeshan Ahmed, Priyadarshini Kachroo\nhttps://arxiv.org/abs/2608.06366v1\n2026-08-06T17:57:37Z",
+    "response": "The research paper titled \"Tracing the Heart: An Evidence-Linked Pipeline for Heart-Failure Feature Engineering\" presents an evidence-linked pipeline focused on feature engineering for heart failure. The summary is based solely on the title and does not include additional methods, results, datasets, or findings beyond what is explicitly stated.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "RESEARCH_PAPER",
+      "content": {
+        "title": "Tracing the Heart: An Evidence-Linked Pipeline for Heart-Failure Feature Engineering",
+        "authors": [
+          "Soorya Ram Shimgekar",
+          "Michelle Hu",
+          "Dorisa Shehi",
+          "Daniel Kang",
+          "Roy Ka-Wei Lee",
+          "Koustuv Saha",
+          "Christian Poellabauer",
+          "Christopher Lee",
+          "Sajeev Singh",
+          "Piyum Zonooz",
+          "Navin Kumar",
+          "Zeeshan Ahmed",
+          "Priyadarshini Kachroo"
+        ],
+        "paper_url": "https://arxiv.org/abs/2608.06366v1",
+        "github_url": null,
+        "github_stars": null,
+        "published_date": "2026-08-06T17:57:37Z"
+      },
+      "entityType": "RESEARCH_PAPER",
+      "entityName": "Tracing the Heart: An Evidence-Linked Pipeline for Heart-Failure Feature Engineering",
+      "entityKey": "research_paper:tracing the heart an evidence linked pipeline for heart failure feature engineering"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "Investigating Artificial Intelligence Digital Sovereignty in Mobile Shopping Apps: A Case Study of Nigeria\nGeorge Grispos, Sajda Qureshi\nhttps://arxiv.org/abs/2608.06364v1\n2026-08-06T17:57:28Z",
+    "response": "The research paper titled \"Investigating Artificial Intelligence Digital Sovereignty in Mobile Shopping Apps: A Case Study of Nigeria\" explores the topic of AI digital sovereignty within mobile shopping applications, focusing on a case study of Nigeria. The authors are George Grispos and Sajda Qureshi, and the paper was published on 2026-08-06.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "RESEARCH_PAPER",
+      "content": {
+        "title": "Investigating Artificial Intelligence Digital Sovereignty in Mobile Shopping Apps: A Case Study of Nigeria",
+        "authors": [
+          "George Grispos",
+          "Sajda Qureshi"
+        ],
+        "paper_url": "https://arxiv.org/abs/2608.06364v1",
+        "github_url": null,
+        "github_stars": null,
+        "published_date": "2026-08-06T17:57:28Z"
+      },
+      "entityType": "RESEARCH_PAPER",
+      "entityName": "Investigating Artificial Intelligence Digital Sovereignty in Mobile Shopping Apps: A Case Study of Nigeria",
+      "entityKey": "research_paper:investigating artificial intelligence digital sovereignty in mobile shopping apps a case study of nigeria"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "An Optimal Agnostic PAC Algorithm\nMarkus Engelund Mathiasen, Jian Qian, Nikita Zhivotovskiy\nhttps://arxiv.org/abs/2608.06363v1\n2026-08-06T17:57:25Z",
+    "response": "The research paper titled \"An Optimal Agnostic PAC Algorithm\" focuses on developing an optimal algorithm within the framework of Probably Approximately Correct (PAC) learning in an agnostic setting. The authors, Markus Engelund Mathiasen, Jian Qian, and Nikita Zhivotovskiy, aim to enhance machine learning algorithms' ability to perform well under conditions where the data may not conform exactly to any hypothesis in the hypothesis class being used.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "RESEARCH_PAPER",
+      "content": {
+        "title": "An Optimal Agnostic PAC Algorithm",
+        "authors": [
+          "Markus Engelund Mathiasen",
+          "Jian Qian",
+          "Nikita Zhivotovskiy"
+        ],
+        "paper_url": "https://arxiv.org/abs/2608.06363v1",
+        "github_url": null,
+        "github_stars": null,
+        "published_date": "2026-08-06T17:57:25Z"
+      },
+      "entityType": "RESEARCH_PAPER",
+      "entityName": "An Optimal Agnostic PAC Algorithm",
+      "entityKey": "research_paper:an optimal agnostic pac algorithm"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "AV-AIVAT: 74x Cheaper Agent Evaluation with Certified Anytime-Valid Stopping in Imperfect-Information Games\nBoning Li, Yu Chen, Longbo Huang\nhttps://arxiv.org/abs/2608.06362v1\n2026-08-06T17:57:11Z",
+    "response": "The research paper titled \"AV-AIVAT: 74x Cheaper Agent Evaluation with Certified Anytime-Valid Stopping in Imperfect-Information Games\" introduces a method for evaluating agents in games with imperfect information, focusing on reducing the cost of evaluation by 74 times while ensuring that the stopping criteria are valid at any point during the evaluation process. The authors are Boning Li, Yu Chen, and Longbo Huang, and the paper was published on 2026-08-06T17:57:11Z.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "RESEARCH_PAPER",
+      "content": {
+        "title": "AV-AIVAT: 74x Cheaper Agent Evaluation with Certified Anytime-Valid Stopping in Imperfect-Information Games",
+        "authors": [
+          "Boning Li",
+          "Yu Chen",
+          "Longbo Huang"
+        ],
+        "paper_url": "https://arxiv.org/abs/2608.06362v1",
+        "github_url": null,
+        "github_stars": null,
+        "published_date": "2026-08-06T17:57:11Z"
+      },
+      "entityType": "RESEARCH_PAPER",
+      "entityName": "AV-AIVAT: 74x Cheaper Agent Evaluation with Certified Anytime-Valid Stopping in Imperfect-Information Games",
+      "entityKey": "research_paper:av aivat 74x cheaper agent evaluation with certified anytime valid stopping in imperfect information games"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "Anthropic is turning Claude Code’s auto mode on by default\nTechCrunch\nhttps://techcrunch.com/2026/08/09/anthropic-is-turning-claude-codes-auto-mode-on-by-default/\n2026-08-09T19:20:32Z",
+    "response": "The article from TechCrunch reports that Anthropic is enabling the auto mode of Claude Code by default for users. The main takeaway is that Anthropic is standardizing on auto mode as the initial setting for their AI coding tool.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "NEWS",
+      "content": {
+        "title": "Anthropic is turning Claude Code’s auto mode on by default",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/08/09/anthropic-is-turning-claude-codes-auto-mode-on-by-default/",
+        "published_at": "2026-08-09T19:20:32Z"
+      },
+      "entityType": "NEWS",
+      "entityName": "TechCrunch",
+      "entityKey": "news:techcrunch"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "The AI safety test is becoming a safety risk\nTechCrunch\nhttps://techcrunch.com/2026/08/09/the-ai-safety-test-is-becoming-a-safety-risk/\n2026-08-09T14:30:00Z",
+    "response": "The article from TechCrunch discusses how AI safety tests, intended to ensure the security and reliability of artificial intelligence systems, are starting to pose new risks themselves. The main takeaway is that as these tests become more sophisticated, they can introduce unexpected vulnerabilities or complications, highlighting the need for careful consideration in their design and implementation.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "NEWS",
+      "content": {
+        "title": "The AI safety test is becoming a safety risk",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/08/09/the-ai-safety-test-is-becoming-a-safety-risk/",
+        "published_at": "2026-08-09T14:30:00Z"
+      },
+      "entityType": "NEWS",
+      "entityName": "TechCrunch",
+      "entityKey": "news:techcrunch"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "Scammers are enrolling fake students at US community colleges and using AI to collect financial aid\nThe Decoder\nhttps://the-decoder.com/scammers-are-enrolling-fake-students-at-us-community-colleges-and-using-ai-to-collect-financial-aid/\n2026-08-09T13:00:59Z",
+    "response": "The article from The Decoder discusses a scam where fake students are enrolling at US community colleges and using AI to fraudulently collect financial aid.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "NEWS",
+      "content": {
+        "title": "Scammers are enrolling fake students at US community colleges and using AI to collect financial aid",
+        "source": "The Decoder",
+        "url": "https://the-decoder.com/scammers-are-enrolling-fake-students-at-us-community-colleges-and-using-ai-to-collect-financial-aid/",
+        "published_at": "2026-08-09T13:00:59Z"
+      },
+      "entityType": "NEWS",
+      "entityName": "The Decoder",
+      "entityKey": "news:the decoder"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "Google Deepmind's WeatherNext predicts cyclone tracks and intensity at the same time\nThe Decoder\nhttps://the-decoder.com/google-deepminds-weathernext-predicts-cyclone-tracks-and-intensity-at-the-same-time/\n2026-08-09T12:29:06Z",
+    "response": "Google DeepMind's WeatherNext predicts both cyclone tracks and intensity simultaneously. This tool aims to enhance weather forecasting accuracy and provide more precise information for disaster preparedness.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "NEWS",
+      "content": {
+        "title": "Google Deepmind's WeatherNext predicts cyclone tracks and intensity at the same time",
+        "source": "The Decoder",
+        "url": "https://the-decoder.com/google-deepminds-weathernext-predicts-cyclone-tracks-and-intensity-at-the-same-time/",
+        "published_at": "2026-08-09T12:29:06Z"
+      },
+      "entityType": "NEWS",
+      "entityName": "The Decoder",
+      "entityKey": "news:the decoder"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "AI is flooding Britain's employment courts with lawsuits\nThe Decoder\nhttps://the-decoder.com/ai-is-flooding-britains-employment-courts-with-lawsuits/\n2026-08-09T10:26:43Z",
+    "response": "The article discusses how artificial intelligence is increasingly leading to employment lawsuits in Britain, flooding the country's courts with cases related to AI-related issues in the workplace. The main takeaway is the growing impact of AI on labor disputes and legal challenges in Britain.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "NEWS",
+      "content": {
+        "title": "AI is flooding Britain's employment courts with lawsuits",
+        "source": "The Decoder",
+        "url": "https://the-decoder.com/ai-is-flooding-britains-employment-courts-with-lawsuits/",
+        "published_at": "2026-08-09T10:26:43Z"
+      },
+      "entityType": "NEWS",
+      "entityName": "The Decoder",
+      "entityKey": "news:the decoder"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "Senior AI-Native Fullstack Engineer (m/w/d)\nZvoove\n2026-08-09T11:09:06Z\nFalse\nAI/ML\nArbeitnow\nhttps://www.arbeitnow.com/jobs/companies/zvoove/senior-ai-native-fullstack-engineer-de-munchen-385334",
+    "response": "Title: Senior AI-Native Fullstack Engineer (m/w/d)\nCompany: Zvoove\nRemote Status: On-site\nRole Family: AI/ML\nPosition involves working as a full-stack engineer with a focus on AI-native technologies in Munich.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "JOB",
+      "content": {
+        "company": "Zvoove",
+        "title": "Senior AI-Native Fullstack Engineer (m/w/d)",
+        "date": "2026-08-09T11:09:06Z",
+        "is_remote": false,
+        "role_family": "AI/ML",
+        "url": "https://www.arbeitnow.com/jobs/companies/zvoove/senior-ai-native-fullstack-engineer-de-munchen-385334",
+        "source": "Arbeitnow"
+      },
+      "entityType": "JOB",
+      "entityName": "Zvoove",
+      "entityKey": "job:zvoove"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "Senior Independent AI Engineer / Architect\nA.Team\n2026-07-16T10:10:45Z\nFalse\nAI/ML\nRemotive\nhttps://remotive.com/remote-jobs/software-development/senior-independent-ai-engineer-architect-1919266",
+    "response": "Role: Senior Independent AI Engineer / Architect\nCompany: A.Team\nRemote Status: On-site\nRole Family: AI/ML\nThe position involves senior-level responsibilities in AI engineering and architecture, likely requiring significant experience and expertise in AI/ML.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "JOB",
+      "content": {
+        "company": "A.Team",
+        "title": "Senior Independent AI Engineer / Architect",
+        "date": "2026-07-16T10:10:45Z",
+        "is_remote": false,
+        "role_family": "AI/ML",
+        "url": "https://remotive.com/remote-jobs/software-development/senior-independent-ai-engineer-architect-1919266",
+        "source": "Remotive"
+      },
+      "entityType": "JOB",
+      "entityName": "A.Team",
+      "entityKey": "job:a team"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "CircuitHub\n58",
+    "response": "CircuitHub is a startup with 58 employees.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "STARTUP",
+      "source": {
+        "name": "Y Combinator",
+        "url": "https://www.ycombinator.com/companies/circuithub"
+      },
+      "content": {
+        "entityName": "CircuitHub",
+        "employeeCount": 58
+      },
+      "collectedAt": "2026-08-09T21:11:02.436232+00:00",
+      "entityType": "STARTUP",
+      "entityName": "CircuitHub",
+      "entityKey": "startup:circuithub"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "iCracked\n51",
+    "response": "Startup Name: iCracked\nEmployee Count: 51",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "STARTUP",
+      "source": {
+        "name": "Y Combinator",
+        "url": "https://www.ycombinator.com/companies/icracked"
+      },
+      "content": {
+        "entityName": "iCracked",
+        "employeeCount": 51
+      },
+      "collectedAt": "2026-08-09T21:11:02.436246+00:00",
+      "entityType": "STARTUP",
+      "entityName": "iCracked",
+      "entityKey": "startup:icracked"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "42Floors\n60",
+    "response": "Startup Name: 42Floors\nEmployee Count: 60",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "STARTUP",
+      "source": {
+        "name": "Y Combinator",
+        "url": "https://www.ycombinator.com/companies/42floors"
+      },
+      "content": {
+        "entityName": "42Floors",
+        "employeeCount": 60
+      },
+      "collectedAt": "2026-08-09T21:11:02.436250+00:00",
+      "entityType": "STARTUP",
+      "entityName": "42Floors",
+      "entityKey": "startup:42floors"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "PlanGrid\n355",
+    "response": "PlanGrid is a startup with 355 employees.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "STARTUP",
+      "source": {
+        "name": "Y Combinator",
+        "url": "https://www.ycombinator.com/companies/plangrid"
+      },
+      "content": {
+        "entityName": "PlanGrid",
+        "employeeCount": 355
+      },
+      "collectedAt": "2026-08-09T21:11:02.436253+00:00",
+      "entityType": "STARTUP",
+      "entityName": "PlanGrid",
+      "entityKey": "startup:plangrid"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "WireOver\n2",
+    "response": "WireOver is a startup with 2 employees.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "STARTUP",
+      "source": {
+        "name": "Y Combinator",
+        "url": "https://www.ycombinator.com/companies/wireover"
+      },
+      "content": {
+        "entityName": "WireOver",
+        "employeeCount": 2
+      },
+      "collectedAt": "2026-08-09T21:11:02.436256+00:00",
+      "entityType": "STARTUP",
+      "entityName": "WireOver",
+      "entityKey": "startup:wireover"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "ChatGPT\nChatGPT\nFREEMIUM",
+    "response": "Product: ChatGPT\nStartup/Company: ChatGPT\nPricing Model: Freemium",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "PRODUCT",
+      "source": {
+        "name": "AIFOXX",
+        "url": "https://chat.openai.com"
+      },
+      "content": {
+        "startupName": "ChatGPT",
+        "productName": "ChatGPT",
+        "pricingModel": "FREEMIUM"
+      },
+      "collectedAt": "2026-08-09T21:14:18.751996+00:00",
+      "entityType": "PRODUCT",
+      "entityName": "ChatGPT",
+      "entityKey": "product:chatgpt"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "Google Gemini\nGoogle Gemini\nFREEMIUM",
+    "response": "Product Name: Google Gemini  \nPricing Model: Freemium  \nCompany: Google",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "PRODUCT",
+      "source": {
+        "name": "AIFOXX",
+        "url": "https://gemini.google.com"
+      },
+      "content": {
+        "startupName": "Google Gemini",
+        "productName": "Google Gemini",
+        "pricingModel": "FREEMIUM"
+      },
+      "collectedAt": "2026-08-09T21:14:18.752022+00:00",
+      "entityType": "PRODUCT",
+      "entityName": "Google Gemini",
+      "entityKey": "product:google gemini"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "Claude\nClaude\nFREEMIUM",
+    "response": "Product: Claude\nStartup: Claude\nPricing Model: Freemium",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "PRODUCT",
+      "source": {
+        "name": "AIFOXX",
+        "url": "https://claude.ai"
+      },
+      "content": {
+        "startupName": "Claude",
+        "productName": "Claude",
+        "pricingModel": "FREEMIUM"
+      },
+      "collectedAt": "2026-08-09T21:14:18.752028+00:00",
+      "entityType": "PRODUCT",
+      "entityName": "Claude",
+      "entityKey": "product:claude"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "Perplexity\nPerplexity\nFREEMIUM",
+    "response": "Product Name: Perplexity  \nStartup/Company: Perplexity  \nPricing Model: Freemium",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "PRODUCT",
+      "source": {
+        "name": "AIFOXX",
+        "url": "https://perplexity.ai"
+      },
+      "content": {
+        "startupName": "Perplexity",
+        "productName": "Perplexity",
+        "pricingModel": "FREEMIUM"
+      },
+      "collectedAt": "2026-08-09T21:14:18.752034+00:00",
+      "entityType": "PRODUCT",
+      "entityName": "Perplexity",
+      "entityKey": "product:perplexity"
+    }
+  },
+  {
+    "chunkIndex": 0,
+    "text": "Microsoft Copilot\nMicrosoft Copilot\nFREEMIUM",
+    "response": "Microsoft Copilot is a product with a freemium pricing model.",
+    "record": {
+      "schemaVersion": "1.0",
+      "recordType": "PRODUCT",
+      "source": {
+        "name": "AIFOXX",
+        "url": "https://copilot.microsoft.com"
+      },
+      "content": {
+        "startupName": "Microsoft Copilot",
+        "productName": "Microsoft Copilot",
+        "pricingModel": "FREEMIUM"
+      },
+      "collectedAt": "2026-08-09T21:14:18.752039+00:00",
+      "entityType": "PRODUCT",
+      "entityName": "Microsoft Copilot",
+      "entityKey": "product:microsoft copilot"
+    }
+  }
+]
